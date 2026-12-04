@@ -1,0 +1,1 @@
+{"hooks":[{"action":{"command":"cd backend && javac -d out $(find src -name '*.java') && java -cp out com.revenant.DiagnosisEngineTest","type":"command"},"description":"Run diagnosis engine tests whenever backend Java sources change","matcher":"backend/src/.*\\.java$","name":"run-diagnosis-tests","trigger":"PostFileSave"}],"version":"v1"}
